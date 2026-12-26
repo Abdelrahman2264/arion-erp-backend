@@ -1,0 +1,5 @@
+CREATE DATABASE ArionDb;
+GO
+
+USE ArionDb;
+GO

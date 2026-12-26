@@ -1,0 +1,61 @@
+-- Run from inside the Database folder (SQLCMD mode).
+:ON ERROR EXIT
+USE ArionDb;
+GO
+:r .\03_Views\01_Base\vw_AccountTree.sql
+:r .\03_Views\01_Base\vw_CodeValue.sql
+:r .\03_Views\01_Base\vw_RegionPath.sql
+:r .\03_Views\01_Base\vw_StatusLookup.sql
+:r .\03_Views\01_Base\vw_UserDirectory.sql
+:r .\03_Views\02_Sales\vw_CurrentPriceList.sql
+:r .\03_Views\02_Sales\vw_CustomerOverview.sql
+:r .\03_Views\02_Sales\vw_CustomerReceivables.sql
+:r .\03_Views\02_Sales\vw_SalesOrderHeader.sql
+:r .\03_Views\02_Sales\vw_SalesOrderLineDetail.sql
+:r .\03_Views\02_Sales\vw_SalesPipeline.sql
+:r .\03_Views\03_Purchasing\vw_LatePoShipments.sql
+:r .\03_Views\03_Purchasing\vw_OpenPurchaseOrderLines.sql
+:r .\03_Views\03_Purchasing\vw_PurchaseOrderStatus.sql
+:r .\03_Views\03_Purchasing\vw_SupplierPayables.sql
+:r .\03_Views\03_Purchasing\vw_SupplierPerformance.sql
+:r .\03_Views\03_Purchasing\vw_ThreeWayMatchExceptions.sql
+:r .\03_Views\04_Inventory\vw_ReorderAlerts.sql
+:r .\03_Views\04_Inventory\vw_StockAvailability.sql
+:r .\03_Views\04_Inventory\vw_StockLedger.sql
+:r .\03_Views\04_Inventory\vw_StockOnHand.sql
+:r .\03_Views\04_Inventory\vw_StockValuation.sql
+:r .\03_Views\05_Production\vw_BomExpanded.sql
+:r .\03_Views\05_Production\vw_MaterialShortages.sql
+:r .\03_Views\05_Production\vw_ProductionOrderProgress.sql
+:r .\03_Views\05_Production\vw_QualitySummary.sql
+:r .\03_Views\05_Production\vw_UnitTraceability.sql
+:r .\03_Views\06_AfterSales\vw_TechnicianWorkload.sql
+:r .\03_Views\06_AfterSales\vw_TicketOverview.sql
+:r .\03_Views\06_AfterSales\vw_TicketSlaStatus.sql
+:r .\03_Views\06_AfterSales\vw_WarrantyStatus.sql
+:r .\03_Views\07_Finance\vw_BankReconciliationStatus.sql
+:r .\03_Views\07_Finance\vw_BudgetVsActual.sql
+:r .\03_Views\07_Finance\vw_FixedAssetRegister.sql
+:r .\03_Views\07_Finance\vw_JournalDetail.sql
+:r .\03_Views\07_Finance\vw_PaymentRegister.sql
+:r .\03_Views\07_Finance\vw_PeriodCloseChecklist.sql
+:r .\03_Views\07_Finance\vw_ProfitByFactory.sql
+:r .\03_Views\07_Finance\vw_TaxSummary.sql
+:r .\03_Views\07_Finance\vw_TrialBalance.sql
+:r .\03_Views\08_HR\vw_AttendanceMonthly.sql
+:r .\03_Views\08_HR\vw_CurrentSalary.sql
+:r .\03_Views\08_HR\vw_EmployeeDirectory.sql
+:r .\03_Views\08_HR\vw_PayrollRunSummary.sql
+:r .\03_Views\08_HR\vw_RecruitmentPipeline.sql
+:r .\03_Views\09_Security\vw_ActiveSessions.sql
+:r .\03_Views\09_Security\vw_AuditTrail.sql
+:r .\03_Views\09_Security\vw_NotificationQueue.sql
+:r .\03_Views\09_Security\vw_PendingApprovals.sql
+:r .\03_Views\09_Security\vw_StatusHistory.sql
+:r .\03_Views\09_Security\vw_UserPermissions.sql
+:r .\03_Views\10_AI\vw_ActiveModelVersions.sql
+:r .\03_Views\10_AI\vw_ForecastCurrent.sql
+:r .\03_Views\10_AI\vw_ForecastVsActual.sql
+:r .\03_Views\10_AI\vw_OpenRiskAlerts.sql
+PRINT '03_Deploy_Views.sql finished';
+GO

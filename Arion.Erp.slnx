@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Arion.Api/Arion.Api.csproj" />
+    <Project Path="src/Arion.Application/Arion.Application.csproj" />
+    <Project Path="src/Arion.Domain/Arion.Domain.csproj" />
+    <Project Path="src/Arion.Infrastructure/Arion.Infrastructure.csproj" />
+    <Project Path="src/Arion.SharedKernel/Arion.SharedKernel.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Arion.ArchitectureTests/Arion.ArchitectureTests.csproj" Id="553558f8-0046-458d-aab6-80fe3ddf7f33" />
+    <Project Path="tests/Arion.IntegrationTests/Arion.IntegrationTests.csproj" Id="cd0c0f3d-671e-4f5d-ac82-6a928c86d39f" />
+    <Project Path="tests/Arion.UnitTests/Arion.UnitTests.csproj" />
+  </Folder>
+</Solution>
