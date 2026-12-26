@@ -20,6 +20,7 @@ if (string.IsNullOrWhiteSpace(jwtSettings.Key) || jwtSettings.Key.Length < 32)
 {
     throw new InvalidOperationException("Configuration error: 'Jwt:Key' must be configured and at least 32 characters long.");
 }
+// Test Comment From Ayman Machine
 
 var connectionString = builder.Configuration.GetConnectionString("ArionDb");
 if (string.IsNullOrWhiteSpace(connectionString))
